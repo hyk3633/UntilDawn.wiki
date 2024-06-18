@@ -1,7 +1,7 @@
 # GameModeMainMap (AGameModeBase 상속)
-### ⚙패킷 처리
 - 아이템, 좀비 캐릭터, 플레이어 캐릭터, 투사체와 같은 게임 내 모든 액터들을 총괄
 - ClientSocket 객체의 메시지 큐로 부터 데이터를 빼와서 각종 패킷 타입에 따른 처리를 진행함
+### ⚙패킷 처리
 ### 📄Code
 
 <details>
