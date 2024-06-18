@@ -2,7 +2,7 @@
 - 로그인 맵에서 로그인 및 회원가입에 대한 처리를 담당하는 역할
 - ClientSocket 객체의 메시지 큐로 부터 데이터를 빼와서 로그인, 회원가입과 같은 처리를 진행함
 - 로그인이 성공하면 게임 맵으로 LevelTransition
-### ⚙좀비 관련 동작을 처리하는 워커 스레드 생성
+### ⚙GameModeLoginMap 
 ### 📄Code
 
 <details>
