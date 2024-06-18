@@ -1,8 +1,8 @@
 # PlayerCharacter (ACharacter 상속)
-### ⚙플레이어 캐릭터
 - 플레이어가 조종하는 캐릭터
 - Ability System Component의 아바타 액터를 담당
 - PlayerController 여부를 통해 로컬 플레이어와 리모트 플레이어를 구분
+### ⚙플레이어 캐릭터
 ### 📄Code
 
 <details>
